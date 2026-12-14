@@ -683,7 +683,25 @@ header .user-name-text{overflow:hidden;text-overflow:ellipsis;max-width:100px;}
 .grid .price{font-size:20px!important;margin-bottom:8px;}.hero{padding:24px 0 18px!important;}.hero h1{font-size:30px!important;}
 }
 </style><link rel="stylesheet" href="ada-popup.css?v=1">
+<style>
+.ofa-notice{display:block;overflow:hidden;background:#c81028;color:#fff;text-decoration:none;font:600 14px/1.5 Montserrat,sans-serif;letter-spacing:0}
+.ofa-notice:hover,.ofa-notice:focus-visible{color:white;background:#ac0c22}
+.ofa-notice:focus-visible{outline:2px solid white;outline-offset:-3px}
+.ofa-notice-track{display:flex;width:max-content;animation:ofa-scroll 10s linear infinite}
+.ofa-notice-track>span{min-width:33.34vw;text-align:center;white-space:nowrap;padding:11px 32px}
+.ofa-notice:hover .ofa-notice-track,.ofa-notice:focus .ofa-notice-track{animation-play-state:paused}
+@keyframes ofa-scroll{to{transform:translateX(-25%)}}
+@media(prefers-reduced-motion:reduce){.ofa-notice-track{animation:none;width:100%}.ofa-notice-track>span{width:100%;white-space:normal;padding:10px}.ofa-notice-track>[aria-hidden]{display:none}}
+</style>
 </head><body>
+<a class="ofa-notice" href="https://t.me/ofabackup" target="_blank" rel="noopener noreferrer">
+  <span class="ofa-notice-track">
+    <span><strong>All sales are closed.</strong> For service, contact <u>t.me/ofabackup</u></span>
+    <span aria-hidden="true"><strong>All sales are closed.</strong> For service, contact <u>t.me/ofabackup</u></span>
+    <span aria-hidden="true"><strong>All sales are closed.</strong> For service, contact <u>t.me/ofabackup</u></span>
+    <span aria-hidden="true"><strong>All sales are closed.</strong> For service, contact <u>t.me/ofabackup</u></span>
+  </span>
+</a>
 <header><nav class="nav" aria-label="Store navigation"><div class="brand">ONE<span>FORALL</span><small class="muted" style="font-size:10px;letter-spacing:2px;margin-left:12px">GAME SERVICE</small></div><div id="storeSections" class="store-sections" role="group" aria-label="Shop sections"><button data-store-section="steam" aria-pressed="true">Steam &amp; PC</button><button data-store-section="xbox" aria-pressed="false">Xbox</button><button data-store-section="software" aria-pressed="false">Software &amp; Services</button></div><div class="header-actions" role="group" aria-label="Account and shopping controls"><button id="guideBtn" type="button" title="How to use Offline Accounts">Offline Guide 📖</button><button id="accountBtn" type="button" aria-label="Login with Google">Login <img src="assets/google-login-logo.webp" alt="" width="20" height="20" style="object-fit:contain;vertical-align:middle;flex-shrink:0"></button><button id="themeBtn" class="theme-dot" type="button" aria-label="Change color theme" title="Change theme"><span aria-hidden="true" class="theme-hand">🔥</span></button><button id="currency" title="Switch currency">THB</button><button id="favorites" aria-pressed="false">♡ Saved <span id="savedCount">0</span></button><button id="cartBtn" class="primary">Cart · <span id="cartCount">0</span></button></div></nav></header>
 <aside style="display:none" class="opening-banner" id="openingBanner" aria-label="Grand Opening Special Promotion">
   <div class="opening-banner-wrap">
