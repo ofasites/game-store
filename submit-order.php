@@ -6,6 +6,7 @@ header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 function respond(int $status, array $data): void { http_response_code($status); echo json_encode($data); exit; }
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') respond(405, ['ok'=>false,'error'=>'Use checkout to submit an order.']);
+respond(403, ['ok'=>false, 'error'=>'Checkout is closed. Please do not send payment. For help, contact t.me/ofabackup.']);
 $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
 if ($origin !== '' && !in_array($origin, ['https://oneforallgameservice.com','https://www.oneforallgameservice.com'], true)) respond(403,['ok'=>false,'error'=>'Invalid origin.']);
 if ((int)($_SERVER['CONTENT_LENGTH'] ?? 0) > 2500000) respond(413,['ok'=>false,'error'=>'Order too large.']);
